@@ -35,11 +35,11 @@ Welcome to my evil GitHub profile!
 
 ---
 
-![Dynamic Badge](https://img.shields.io/badge/Github.com%20/-%20AndrewV28-orange?style=for-the-badge&logo=3d&logoColor=white)
+![Dynamic Badge](https://img.shields.io/badge/Github.com%20/-%20EvilAndrewV82-orange?style=for-the-badge&logo=3d&logoColor=white)
 
 ---
 
 *Let's evilly connect, evilly share, and make evil stuff together evilly!*
 
-![snake gif](https://github.com/AndrewV28/AndrewV28/blob/output/github-snake-dark.svg)
+![snake gif](https://github.com/EvilAndrewV82/EvilAndrewV82/blob/output/github-snake-dark.svg)
 
